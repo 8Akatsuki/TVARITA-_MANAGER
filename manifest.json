@@ -1,0 +1,13 @@
+{
+  "name": "Tvarita Manager",
+  "short_name": "Tvarita",
+  "description": "Tvarita Collections business manager",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F5EAD8",
+  "theme_color": "#F5EAD8",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "assets/logo.jpg", "sizes": "628x628", "type": "image/jpeg", "purpose": "any" }
+  ]
+}
